@@ -812,7 +812,7 @@ export default {
   "mqPAjzXryVjFacKC": {
    "name": "Escolha uma Praga",
    "system": {
-    "description": "<p>Todo Gnomo aventureiro ganhou um título especial que faz referência à sua maior vitória contra um Adversário específico. No entanto, o título é exibido apenas como uma letra maiúscula. Por exemplo, L. Nerman Fuddle significa Lichmórlia Nerman Fuddle. Os títulos são uma medalha de honra e, como os Gnomos são muito modestos, raramente são compartilhados com outros. Gnomos causam [[/roll 1d12]] de Pavor contra sua Praga e começam com um Rival de Praga adicional de sua @UUID[Compendium.land-of-eem-rpg.journals.JournalEntry.zMOmKn7bS9uDuRCu.JournalEntryPage.TTA3FOvLV4W8WNLU#backstory]{Biografia}. Escolha uma criatura ou bicho entre os Adversários (pág. 144) ou do <em>Bestiário Vol. 1</em> para ser a Praga do Gnomo.</p>",
+    "description": "<p>Todo Gnomo aventureiro ganhou um título especial que faz referência à sua maior vitória contra um Adversário específico. No entanto, o título é exibido apenas como uma letra maiúscula. Por exemplo, L. Nerman Fuddle significa Lichmórlia Nerman Fuddle. Os títulos são uma medalha de honra e, como os Gnomos são muito modestos, raramente são compartilhados com outros. Gnomos causam [[/roll 1d12]] de Pavor contra sua Praga e começam com um Rival de Praga adicional de sua @UUID[Compendium.land-of-eem-rpg.journals.JournalEntry.zMOmKn7bS9uDuRCu.JournalEntryPage.TTA3FOvLV4W8WNLU#biografia]{Biografia}. Escolha uma criatura ou bicho entre os Adversários (pág. 144) ou do <em>Bestiário Vol. 1</em> para ser a Praga do Gnomo.</p>",
     "source": "Gnomo"
    }
   },

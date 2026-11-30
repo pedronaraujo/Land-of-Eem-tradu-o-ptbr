@@ -42,7 +42,8 @@ MARCAS = re.compile(r'@(?:UUID|DisplayTable|DisplayNPC|Adversary|DisplayAbility|
 
 
 def marcas(texto):
-    return set(MARCAS.findall(texto))
+    # a âncora (#titulo) acompanha o título traduzido da página de destino
+    return {re.sub(r'#[a-z0-9-]+\]$', ']', m) for m in MARCAS.findall(texto)}
 
 
 class Construtor:
