@@ -37,6 +37,14 @@ def traduzivel(s):
     return isinstance(s, str) and re.search('[A-Za-z]', s) is not None
 
 
+# Marcações que precisam sobreviver à tradução: links, rolagens, testes e tags de imagem
+MARCAS = re.compile(r'@(?:UUID|DisplayTable|DisplayNPC|Adversary|DisplayAbility|DisplayItem|DisplayPerk|EncounterTable|ItemTable|SlimItem|SkillCheck|Icon|Midline)\[[^\]]*\]|\[\[[^\]]*\]\]|<img[^>]*>|\$\{\w+\}')
+
+
+def marcas(texto):
+    return set(MARCAS.findall(texto))
+
+
 class Construtor:
     def __init__(self):
         self.mem = {}
@@ -44,12 +52,16 @@ class Construtor:
             self.mem.update(json.loads(f.read_text(encoding='utf-8')))
         self.pendentes = collections.OrderedDict()
         self.usados = set()
+        self.avisos = []
 
     def t(self, en, onde):
         k = h(en)
         if k in self.mem:
             self.usados.add(k)
-            return self.mem[k]
+            pt = self.mem[k]
+            if marcas(en) != marcas(pt):
+                self.avisos.append(f'{k} [{onde}]: marcações diferentes {sorted(marcas(en) ^ marcas(pt))}')
+            return pt
         self.pendentes.setdefault(k, {'en': en, 'onde': onde})
         return None
 
@@ -141,6 +153,8 @@ def main():
     por = collections.Counter(v['onde'].split(':')[0] for v in c.pendentes.values())
     for k, n in por.most_common():
         print(f'  {k}: {n}')
+    for a in c.avisos:
+        print('aviso:', a)
     sobra = set(c.mem) - c.usados
     if sobra:
         print(f'aviso: {len(sobra)} traduções na memória não usadas')

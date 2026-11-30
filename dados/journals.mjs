@@ -62,6 +62,12 @@ export default {
   },
   "Vg05jvFb1N8JX0Do": {
    "@pages": {
+    "chJDdPUX7lzfPU7Y": {
+     "name": "Capa"
+    },
+    "hU2zyzECZmvxNKz0": {
+     "name": "Adversários"
+    },
     "mFf9CVPZeV8qlZkq": {
      "name": "Habilidades"
     }
