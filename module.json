@@ -1,0 +1,32 @@
+{
+  "id": "eem-traducao-ptbr",
+  "title": "Land of Eem — Compêndio em Português",
+  "description": "Traduz para o português, com os nomes oficiais do Livro Básico, o conteúdo dos compêndios do sistema Land of Eem (Unofficial): classes e habilidades, povos, equipamentos, tabelas, diários de regras, aventura e personagens prontos. Não altera o sistema; desligue nas configurações para ver o original em inglês.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Kachium"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "land-of-eem-rpg",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.2.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "url": "https://github.com/pedronaraujo/Land-of-Eem-tradu-o-ptbr",
+  "manifest": "https://raw.githubusercontent.com/pedronaraujo/Land-of-Eem-tradu-o-ptbr/main/module.json",
+  "download": "https://github.com/pedronaraujo/Land-of-Eem-tradu-o-ptbr/archive/refs/heads/main.zip"
+}
