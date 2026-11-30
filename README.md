@@ -42,3 +42,9 @@ node tests/aplicar.test.mjs
 ```
 
 Se o sistema mudar um texto, o hash muda e a frase aparece como pendente, sem quebrar o resto.
+
+## Ícones dos itens
+
+Os equipamentos, habilidades, Benefícios e Peculiaridades que usam a imagem genérica do sistema recebem um ícone desenhado no estilo da ficha ilustrada (medalhão dourado). Itens com arte própria não mudam. Dá para desligar em Configurações do Mundo ("Ícones ilustrados nos itens").
+
+Para regenerar: `python3 tools/icones/itens.py` (desenhos em `tools/icones/motivos*.py`, regras em `mapa.py`, correções por item em `itens.py`; as habilidades seguem o mapa da ficha ilustrada em `tools/icones/ficha.json`).

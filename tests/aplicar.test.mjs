@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import assert from 'node:assert/strict'
 globalThis.Hooks = { once() {}, on() {} }
 globalThis.foundry = { utils: { deepClone: (x) => structuredClone(x) } }
-const { aplicar } = await import('../scripts/main.mjs')
+const { aplicar, aplicarIcones } = await import('../scripts/main.mjs')
 const { PACOTES } = await import('../dados/index.mjs')
 
 const cache = (p) => JSON.parse(fs.readFileSync(new URL(`../tools/.cache/${p}.json`, import.meta.url)))
@@ -41,3 +41,20 @@ assert.ok(ator.items.some((i) => i.name === 'Chapéu'))
 assert.equal(PACOTES.folk.folders['WUIoxGva6TB2EQAo'], 'Humanos')
 assert.equal(PACOTES.classes.label, 'Classes')
 console.log('ok')
+
+// Ícones: troca a arte genérica do sistema, inclusive nos itens embutidos, e preserva arte própria
+const mundanos = cache('mundane-items')
+const besta = structuredClone(Object.values(mundanos).find((v) => v.name === 'Crossbow'))
+aplicarIcones('land-of-eem-rpg.mundane-items', besta)
+assert.equal(besta.img, 'modules/eem-traducao-ptbr/assets/icones/besta.svg')
+const comArte = { ...structuredClone(besta), img: 'worlds/x/arte.webp' }
+aplicarIcones('land-of-eem-rpg.mundane-items', comArte)
+assert.equal(comArte.img, 'worlds/x/arte.webp')
+const ator2 = structuredClone(atores['!actors!plvjEC1ARN2BNR7s'])
+ator2.items = ator2.items.map((id) => structuredClone(atores[`!actors.items!plvjEC1ARN2BNR7s.${id}`]))
+aplicarIcones('land-of-eem-rpg.actors', ator2)
+assert.ok(ator2.items.every((i) => i.img.startsWith('modules/eem-traducao-ptbr/assets/icones/')))
+for (const m of new Set(Object.values((await import('../dados/icones.mjs')).default).flatMap(Object.values)))
+  assert.ok(fs.existsSync(new URL(`../assets/icones/${m}.svg`, import.meta.url)), m)
+console.log('ok')
+
