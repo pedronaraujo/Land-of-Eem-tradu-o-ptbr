@@ -4,6 +4,7 @@
 // Os textos ficam em dados/*.mjs, gerados por tools/construir.py.
 
 import { PACOTES } from '../dados/index.mjs'
+import ICONES from '../dados/icones.mjs'
 
 const MODULO = 'eem-traducao-ptbr'
 const SISTEMA = 'land-of-eem-rpg'
@@ -32,21 +33,43 @@ export function aplicar(src, tr) {
   return src
 }
 
+const ARTE_PADRAO = 'systems/land-of-eem-rpg/assets/tokens/'
+const caminhoIcone = (m) => `modules/${MODULO}/assets/icones/${m}.svg`
+
+/** Troca a arte genérica do sistema (gear/ability/perk/quirk.webp) pelo ícone desenhado do item. */
+export function aplicarIcones(pack, dados) {
+  const mapa = ICONES[pack.split('.').pop()]
+  if (!mapa || !dados?._id || !icones()) return dados
+  const trocar = (doc, chave) => {
+    const m = mapa[chave]
+    if (m && (!doc.img || doc.img.startsWith(ARTE_PADRAO))) doc.img = caminhoIcone(m)
+  }
+  trocar(dados, dados._id)
+  for (const item of Array.isArray(dados.items) ? dados.items : []) if (item?._id) trocar(item, `${dados._id}.${item._id}`)
+  return dados
+}
+
 function traduzirDocumento(pack, dados) {
   const t = TRADUCOES.get(pack)
   if (!t || !dados?._id) return dados
+  aplicarIcones(pack, dados)
   const tr = t.entries?.[dados._id] ?? (t.folders?.[dados._id] ? { name: t.folders[dados._id] } : null)
   return tr ? aplicar(dados, tr) : dados
 }
 
 /** Na entrada do índice só existem alguns campos; o nome original fica guardado para buscas por nome. */
 function traduzirIndice(pack, entrada) {
+  if (entrada?._id && 'img' in entrada) aplicarIcones(pack, entrada)
   const tr = TRADUCOES.get(pack)?.entries?.[entrada?._id]
   if (!tr) return entrada
   entrada.nomeOriginal ??= entrada.name
   const parcial = {}
   for (const k of Object.keys(tr)) if (k in entrada || k === 'name') parcial[k] = tr[k]
   return aplicar(entrada, parcial)
+}
+
+function icones() {
+  try { return game.settings.get(MODULO, 'icones') } catch { return true }
 }
 
 function ativo() {
@@ -109,6 +132,15 @@ Hooks.once('init', () => {
     default: true,
     requiresReload: true,
   })
+  game.settings.register(MODULO, 'icones', {
+    name: 'Ícones ilustrados nos itens',
+    hint: 'Troca a imagem genérica dos equipamentos, habilidades, Benefícios e Peculiaridades do compêndio por ícones desenhados no estilo da ficha ilustrada.',
+    scope: 'world',
+    config: true,
+    type: Boolean,
+    default: true,
+    requiresReload: true,
+  })
   if (!ativo()) return
   traduzirMetadados()
   instalarBackend()
@@ -125,7 +157,7 @@ Hooks.once('setup', () => {
 })
 
 Hooks.once('ready', () => {
-  const api = { aplicar, traducoes: TRADUCOES, ativo }
+  const api = { aplicar, aplicarIcones, icones: ICONES, traducoes: TRADUCOES, ativo }
   const mod = game.modules.get(MODULO)
   if (mod) mod.api = api
 })

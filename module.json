@@ -2,7 +2,7 @@
   "id": "eem-traducao-ptbr",
   "title": "Land of Eem — Compêndio em Português",
   "description": "Traduz para o português, com os nomes oficiais do Livro Básico, o conteúdo dos compêndios do sistema Land of Eem (Unofficial): classes e habilidades, povos, equipamentos, tabelas, diários de regras, aventura e personagens prontos. Não altera o sistema; desligue nas configurações para ver o original em inglês.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "Kachium"
