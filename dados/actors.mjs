@@ -6,6 +6,7 @@ export default {
  },
  "entries": {
   "KZLAv5e9WQZLNwit": {
+   "name": "Vorícia Wrynch",
    "system": {
     "class": "Malandro",
     "folk": "Humano",
@@ -19,6 +20,9 @@ export default {
      "Pescar",
      "Conhecimento de Tesouros"
     ]
+   },
+   "prototypeToken": {
+    "name": "Vorícia Wrynch"
    },
    "@items": {
     "9g7vkUffm0NbHKz9": {
@@ -57,6 +61,12 @@ export default {
     "Z45cvl93S7Yp8pAD": {
      "name": "Vara de Pescar"
     },
+    "cH6YwX7CfQH6Q3oo": {
+     "name": "Espada Curta"
+    },
+    "huWA34xdIFpMY6QB": {
+     "name": "Gazuas"
+    },
     "klqto8YKxu6ZQvIv": {
      "name": "Mão Leve",
      "system": {
@@ -66,6 +76,9 @@ export default {
     },
     "sLNby587whoojBDs": {
      "name": "Faca"
+    },
+    "tNcxAQqspJeDC0ne": {
+     "name": "Manto Pesado"
     },
     "vyHha1C8ZCXEpDyD": {
      "name": "Arpéu"
@@ -86,6 +99,7 @@ export default {
    }
   },
   "Mlcwi1G31nxWqJQO": {
+   "name": "Kiri Lareira",
    "system": {
     "class": "Bardo",
     "folk": "Pantaneiro",
@@ -99,6 +113,9 @@ export default {
      "Misturar-se à Multidão",
      "Escrita"
     ]
+   },
+   "prototypeToken": {
+    "name": "Kiri Lareira"
    },
    "@items": {
     "1RzcVBHdiM2IkYPS": {
@@ -122,6 +139,7 @@ export default {
      "name": "Revista em Quadrinhos [valiosa]"
     },
     "CTKlWjvtQ19oeNHm": {
+     "name": "Rabeca",
      "system": {
       "description": "<p>Durante Combate, o instrumento do Bardo conta como uma arma à distância e causa Pavor não letal que não pode ser Bloqueado por armadura.</p>"
      }
@@ -184,6 +202,7 @@ export default {
    }
   },
   "TTAHc1BMQ9MjJ213": {
+   "name": "Rita Springle",
    "system": {
     "class": "Parça Leal",
     "folk": "Muçaro",
@@ -197,6 +216,9 @@ export default {
      "Reparos",
      "Carpintaria"
     ]
+   },
+   "prototypeToken": {
+    "name": "Rita Springle"
    },
    "@items": {
     "8pQv9qkZv8CCKbvb": {
@@ -226,6 +248,9 @@ export default {
       "source": "O Parça Leal"
      }
     },
+    "EkzSC6Kxr1mTB9XB": {
+     "name": "Flechas (Munição)"
+    },
     "Jj3zQlJziqscJlNm": {
      "name": "Dar uma Mão",
      "system": {
@@ -238,6 +263,12 @@ export default {
     },
     "L9zt4kWQs3sjbRlq": {
      "name": "Serra"
+    },
+    "NYSIngdrwaqHRNHp": {
+     "name": "Arco"
+    },
+    "NxVZLgwmPCtSCKu4": {
+     "name": "Frigideira"
     },
     "O25rDRVhVWU2gIJB": {
      "name": "Rações Normais",
@@ -277,6 +308,7 @@ export default {
    }
   },
   "gSmEYyayIUmgQsG9": {
+   "name": "Esquilo",
    "system": {
     "class": "Masmorreiro",
     "folk": "Gosma Gelatinosa",
@@ -290,6 +322,9 @@ export default {
      "Esconder",
      "Visão no Escuro"
     ]
+   },
+   "prototypeToken": {
+    "name": "Esquilo"
    },
    "@items": {
     "0vwDCPJi06N5TS7L": {
@@ -333,6 +368,9 @@ export default {
       "description": "<p>Masmorreiros têm um subordinado PNJ com nome (também conhecido como estagiário ou novato). O subordinado segue o Masmorreiro por aí e (talvez de má vontade) obedece ordens. Ele tem +1 em um Atributo e suas Perícias associadas, mas -3 em todo o resto. Tem 1 de Coragem e não participa de Combate. Se um subordinado sofrer Pavor, ele &ldquo;dá uma pausa&rdquo; pelo resto da sessão.</p><ul><li><strong>Fortão:</strong> +1 Vigor</li></ul>",
       "source": "Masmorreiro"
      }
+    },
+    "BTvfCmVJ1Mis9g3l": {
+     "name": "Adaga"
     },
     "F4nzVlezbnv8zYox": {
      "name": "Barreira do Idioma",
@@ -422,6 +460,9 @@ export default {
       "source": "Cavaleiro Errante"
      }
     },
+    "6FqyuZq8xpIuNSWr": {
+     "name": "Ombreiras"
+    },
     "7jaXN2X9827GDtX0": {
      "name": "Corda de 15 m"
     },
@@ -437,6 +478,9 @@ export default {
       "description": "<p>Bogrílios são historicamente um povo de pântanos e rios. O PJ pode prender a respiração por 30 minutos.</p>",
       "source": "Ancestral"
      }
+    },
+    "IXkyBKl53Wg44Do6": {
+     "name": "Remo de Madeira"
     },
     "KgzJTUD43RgRFfEy": {
      "name": "Montaria",
@@ -491,12 +535,16 @@ export default {
       "source": "Cavaleiro Errante"
      }
     },
+    "vGx2xYO8PnwoDHgf": {
+     "name": "Espada Magnífica"
+    },
     "xPi9eLqi1uJx2clW": {
      "name": "Baralho"
     }
    }
   },
   "plvjEC1ARN2BNR7s": {
+   "name": "B. Coelho Ricochete",
    "system": {
     "class": "Gnomo",
     "folk": "Gnomo",
@@ -510,6 +558,9 @@ export default {
      "Pescar",
      "Nadar"
     ]
+   },
+   "prototypeToken": {
+    "name": "B. Coelho Ricochete"
    },
    "@items": {
     "5AQQ1anBn7j67Xvx": {
@@ -585,6 +636,9 @@ export default {
     },
     "tmKZVsKYUcnWqBxU": {
      "name": "Rede"
+    },
+    "y1StbXCy0FseOqJv": {
+     "name": "Gancho de Pescar"
     }
    }
   }

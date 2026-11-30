@@ -56,6 +56,21 @@ export default {
        "Povos"
       ]
      }
+    },
+    "KDnwnUPb961m6nxI": {
+     "system": {
+      "folk": "boblin"
+     }
+    },
+    "QTORasYKNzpP8uNt": {
+     "system": {
+      "folk": "gnomo"
+     }
+    },
+    "lfItx1KCyWQXbKzr": {
+     "system": {
+      "folk": "humano"
+     }
     }
    }
   }
