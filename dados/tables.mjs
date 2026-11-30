@@ -11,6 +11,94 @@ export default {
   "iBQqUbwVKcko0mAD": "Biografias"
  },
  "entries": {
+  "2ijEeryMsnyVqkkM": {
+   "name": "Intruso Errante — Reações",
+   "@results": {
+    "7zUH7HPaCEcxHcdq": {
+     "name": "Generosa"
+    },
+    "Bb6ejTUOcq5QAbvL": {
+     "name": "Precisa de ajuda"
+    },
+    "DHKn8Vo8I9yQTFgB": {
+     "name": "Defensiva"
+    },
+    "FVMVQrYPeP7esM7a": {
+     "name": "Raivosa"
+    },
+    "GmL2PyrrTXYUjAsF": {
+     "name": "Quer fazer uma troca"
+    },
+    "MF1g8qmrVe5tpwxp": {
+     "name": "Cautelosa"
+    },
+    "PB5vQg71EBaVstlC": {
+     "name": "Prestativa"
+    },
+    "PcR8umUsZqDflNOf": {
+     "name": "Violenta"
+    },
+    "Q1Tt6qI6L8kUsL2r": {
+     "name": "Alheia"
+    },
+    "W98WRlHGnKuGNB1C": {
+     "name": "Faminta"
+    },
+    "WEMD2QdikEIsj7NH": {
+     "name": "Quer se juntar ao grupo"
+    },
+    "XuhD2VyC7STt6nsf": {
+     "name": "Desconfiada"
+    },
+    "Y0gYZqdW8hZOuXfT": {
+     "name": "Hostil"
+    },
+    "cEJR2nHCl3hMOffh": {
+     "name": "Irritante"
+    },
+    "fmSuPx8XVU35WOY5": {
+     "name": "Inquisitiva"
+    },
+    "ggq38OxVo9CoJpRv": {
+     "name": "Rouba"
+    },
+    "hfx1Ohqxex6WQCLF": {
+     "name": "Inamistosa"
+    },
+    "lF1eII8U4GflkPIg": {
+     "name": "Quer tesouro"
+    },
+    "sZ8m6nFWXBoCgxyj": {
+     "name": "Amigável"
+    },
+    "xfj8GswFw2ptX2pJ": {
+     "name": "Perdidos"
+    }
+   }
+  },
+  "5E8aE4P6Z9PbxPGP": {
+   "name": "D6 Falha com um A Mais",
+   "@results": {
+    "PMqVOQmidIRZdsfe": {
+     "description": "O PJ erra, mas altera o Ataque ou Ação planejada do Adversário."
+    },
+    "SyG5HjcNafpGza9E": {
+     "description": "O PJ erra, mas coloca o Adversário em uma posição ruim ou precária."
+    },
+    "ZOsvpFehR3L7tECV": {
+     "description": "O PJ erra, mas consegue proteger um aliado vulnerável."
+    },
+    "rz6PLsy0Jp7tFX2G": {
+     "description": "O PJ erra, mas atinge um objeto no ambiente com um efeito positivo."
+    },
+    "taeWbpTKs87OJUmY": {
+     "description": "O PJ erra, mas atrapalha ou atrasa outros Adversários na luta."
+    },
+    "yrU6I6yy1JBxlWFr": {
+     "description": "O PJ erra, mas prepara a próxima Ação ou Ataque de um aliado."
+    }
+   }
+  },
   "696xv1lmlKSyqH8i": {
    "name": "PNJs Aleatórios - Sobrenome",
    "@results": {
@@ -271,6 +359,29 @@ export default {
     }
    }
   },
+  "ADKc4QNiALpOK1ZL": {
+   "name": "D6 Falha Total",
+   "@results": {
+    "7JNTIiTfOaoJ7Z17": {
+     "description": "O PJ é forçado a uma posição ruim ou precária."
+    },
+    "9GPNJ96rdmKd8lgh": {
+     "description": "O PJ deixa cair a arma ou o item."
+    },
+    "HcIWr6sZpXKfOIJa": {
+     "description": "O PJ acerta acidentalmente um aliado ou objeto no ambiente com um efeito negativo."
+    },
+    "IoO3bDfGSXgl6Oso": {
+     "description": "O PJ altera ou impõe penalidade no próximo Ataque ou Ação de um aliado."
+    },
+    "Nv96in87MEBuRVva": {
+     "description": "O PJ acidentalmente machuca a si mesmo."
+    },
+    "uBgMnw9seTDZuRB5": {
+     "description": "O PJ alerta ou atrai a ira de outros Adversários."
+    }
+   }
+  },
   "AFT1GnwWamzPfoww": {
    "name": "Missões Pessoais do Cavaleiro Errante",
    "@results": {
@@ -317,6 +428,29 @@ export default {
     }
    }
   },
+  "COFwtB46EkEJeYoo": {
+   "name": "Encontros Aleatórios: Descobertas",
+   "@results": {
+    "6L7nVsiYs2PK2n69": {
+     "description": "Os PJs encontram um piquenique abandonado sobre uma pedra. Um gnomo amigável espera para “emboscá-los” com almoço. E é exatamente o que ele faz: oferece almoço e pergunta por qualquer novidade interessante."
+    },
+    "AceB7dIlR9XVQ3LR": {
+     "description": "Um coro de aranhas-rabequistas-de-bolso toca uma melodia surpreendentemente harmoniosa. Se um Bardo decidir tocar junto, consegue harmonizar e improvisar com elas. Depois, as aranhas presenteiam o músico com um graveto mágico, que invoca uma aranha-rabequista-de-bolso para tocar música uma vez por sessão."
+    },
+    "S0QpkAFTftHaaTsy": {
+     "description": "Os PJs encontram pegadas de cascos com flores crescendo dentro delas. Um Teste de Conhecimento ou Terras confirma que são pegadas de unicórnio, e descansar entre as flores cura 1 de Coragem."
+    },
+    "c1p2LjJNWASKC9Be": {
+     "description": "Uma alquimista pantaneira entusiasmada chamada Tibby tem uma poção patenteada para vender com desconto a qualquer interessado: Moedas de Cobre. Ela chama seu elixir de “O Trem Brabo” e adoraria que os PJs o experimentassem e espalhassem a notícia. Poção Trem Brabo: ganhe Vantagem em 1 Teste de Potência."
+    },
+    "ht6Um16mBeNVNDoX": {
+     "description": "Um grupo de Baluartes bogrílios avisa os PJs que um bando de bandidos os esperava de tocaia logo adiante na estrada, mas que agora não há mais perigo. Os Baluartes saúdam os PJs e dizem que continuarão fazendo o possível para manter a Já Foiresta segura para os viajantes."
+    },
+    "rcYxV7ycJToK6EbL": {
+     "description": "Caixotes espalhados pelo caminho e marcas de rodas revelam que uma carroça provavelmente os deixou cair. Investigando melhor, descobre-se que um dos caixotes está cheio de bananas de dinamite. Parecem encharcadas e estragadas, mas uma delas está perfeita."
+    }
+   }
+  },
   "Et3m1kzVDVpB8UKZ": {
    "name": "Defeitos do Bardo",
    "@results": {
@@ -337,6 +471,47 @@ export default {
     },
     "yBAv9VA1dqqXhpB1": {
      "description": "Falar algo sem pensar."
+    }
+   }
+  },
+  "IuuAOnS5QvTIRZvm": {
+   "name": "Encontros Aleatórios: Arriscados",
+   "@results": {
+    "1P4UPBXaw1FNrL6L": {
+     "description": "Um gnomo está sentado, amuado, numa pequena gaiola com uma placa ao lado que diz: “Preso por cultivar árvores.” Ele pede comida e água e implora para ser solto, para poder voltar aos Andarilhos Verdes."
+    },
+    "4TTcwomjI9Msgrkp": {
+     "description": "Uma bruxa boblin chamada Dotty quer que um PJ aleatório massageie seus pés cansados. O PJ que fizer isso ganha uma bolsa de Moedas de Ouro. Se os PJs recusarem, a bruxa amaldiçoa a viagem deles com Desvantagem por 3 dias."
+    },
+    "5VjZEhgaLHVIyosk": {
+     "description": "Sven, o Troll Tirolês, que mora nas colinas ali perto, está acordando os aldeões no meio da noite com sua cantoria incessante. O prefeito quer que alguém tenha uma conversa séria com ele!"
+    },
+    "5fKCVgmdN9mh8zbZ": {
+     "description": "Uma luta de boxe sem luvas acontece entre dois bandidos furiosos: um brutamontes caolho e um nanico ligeiro. Enquanto os companheiros baderneiros gritam e vaiam, um pantaneiro trambiqueiro de cartola recebe apostas em quem vai ganhar. Qual é a sua aposta?"
+    },
+    "KKlhPwltZvoapm28": {
+     "description": "Um prisioneiro foragido foge de um magnata goblin por roubar uma gema preciosa. Ele jura inocência… mas implora por ajuda para esconder uma suspeita gema azul."
+    },
+    "SORNgnORi4CYDABh": {
+     "description": "Uma diligência com dois passageiros maltrapilhos e um cocheiro mudo tem assentos suficientes para convidar os aventureiros para uma carona. O grupo viaja um Hexágono extra, mas, durante o trajeto, a diligência é atacada por bandidos!"
+    },
+    "djbIo4OluF6s7nSy": {
+     "description": "Os PJs encontram um guerreiro pantaneiro rabugento chamado Rotgar, o Ousado, repreendendo seu escudeiro Jop porque o garoto não consegue levantar uma espada de duas mãos."
+    },
+    "gVHAspKB3qdWr1oJ": {
+     "description": "Dezenas e dezenas de peixes boiam de barriga para cima num riacho. Uma investigação revela que uma madeireira goblin está poluindo as águas com lodo verde."
+    },
+    "h4jClrCrmrKJswPy": {
+     "description": "Um gambá gigante atinge os PJs com seu spray nocivo. Todos os Testes Sociais sofrem –1 até que o cheiro seja devidamente lavado."
+    },
+    "rZPnewCWdE6gZxPR": {
+     "description": "Uma briga entre masmorreiros rivais da FCS e da Krog e Filhos começa na estrada bem na sua frente. Um trabalhador com olho de vidro e mão de gancho exige saber de que lado vocês estão."
+    },
+    "vXPWsaccYJaxE8R2": {
+     "description": "Um bugbear cego encara uma placa que aponta na direção de Dunk. Ele diz que precisa chegar lá com urgência para entregar um pedágio de ponte atrasado a Shrugga, o Pisoteador."
+    },
+    "xhjjnymTDQCJ0lhD": {
+     "description": "Um bardo mordaz provoca o grupo quando ele passa, zombando em especial de um membro aleatório do grupo."
     }
    }
   },
@@ -688,6 +863,41 @@ export default {
     },
     "u4GAZ21OILVt3rlT": {
      "description": "Encontrei um misterioso andarilho de voz melodiosa que me marcou profundamente."
+    }
+   }
+  },
+  "MTTopdYDRQPmxK1j": {
+   "name": "D10 Lesões Permanentes",
+   "@results": {
+    "4HBSXL0mcaMQsXtv": {
+     "description": "Pulmões Fracos"
+    },
+    "6no00SvsxAxbLjAI": {
+     "description": "Fobia do que Machucou o PJ"
+    },
+    "GMUkSmcyxzVw047C": {
+     "description": "Perda de Dedos"
+    },
+    "K0AVgXSn5bspcA9h": {
+     "description": "Cicatriz no Rosto"
+    },
+    "R2oRjJZNlqAN69ne": {
+     "description": "Braço Decepado"
+    },
+    "Wb7ABQIdGzAtMVko": {
+     "description": "Perna Ruim"
+    },
+    "l05dCdjyYmzN8XB3": {
+     "description": "Olho Cego"
+    },
+    "oDFN3PmYRPhKWty1": {
+     "description": "Esquecimento"
+    },
+    "qIBq3YV8lltjZYcp": {
+     "description": "Perda Auditiva"
+    },
+    "z0zqRBh7JwTubu05": {
+     "description": "Mão Decepada"
     }
    }
   },
@@ -2189,6 +2399,29 @@ export default {
     }
    }
   },
+  "dkeZgbyrm7THjthp": {
+   "name": "D6 Perturbação no Caminho",
+   "@results": {
+    "BZ07NlgTrm5DnwBl": {
+     "description": "Exaustão"
+    },
+    "LYA9QTenfRGxr5mC": {
+     "description": "Suprimentos Perdidos"
+    },
+    "Vg5tAJCi11VB4j0J": {
+     "description": "Perdidos"
+    },
+    "bSn2XVDxgabJbkr6": {
+     "description": "Atenção Indesejada"
+    },
+    "wR32BZGhdxEqbW33": {
+     "description": "Conflito Interno"
+    },
+    "yy2bDHzZkUnLlp1T": {
+     "description": "Clima Ruim"
+    }
+   }
+  },
   "dzmHzfTvwGtij2wh": {
    "name": "Defeitos do Malandro",
    "@results": {
@@ -2727,6 +2960,29 @@ export default {
     },
     "woyS2rVScFf7KEUn": {
      "description": "Resgatar alguém do perigo."
+    }
+   }
+  },
+  "rxWfPVbd9XuBxzBW": {
+   "name": "Encontros Aleatórios: Perigosos",
+   "@results": {
+    "3valqiUB4HYELul4": {
+     "description": "Zodour, o embaixador Felmog, e sua comitiva vêm descendo a estrada. Quem fizer contato visual com ele será punido!"
+    },
+    "9d3jAO6LZDfP4oyy": {
+     "description": "Um engenheiro goblin prendeu sua gravata num triturador gigante de tocos. Se ele não se libertar nos próximos trinta segundos, vira adubo!"
+    },
+    "RY1cLtD40mBO7NWC": {
+     "description": "Azred, o Louco, poeta humano de um lugar chamado Estepe Fendida, recita um poema para um PJ e espera outro em troca. O poema é: “Três Casas ligadas por juramentos renunciam ao passado e se curvam à morte. Ai de Kreeth, ai de Ur, ai dos Sóis de Ferro que foram.” Azred exige um poema em troca. Falhe e seja amaldiçoado."
+    },
+    "XyutUqOrygyD5tS8": {
+     "description": "Mineradores fogem de uma mina em erupção com rocha derretida. Algum evento vulcânico deixou a estrada intransitável e criou um perigoso lago de lava. A única escapatória é saltar pelas pedras em brasa."
+    },
+    "YrFysosrRRQbg0Xp": {
+     "description": "Um andarilho perdido vestido de bobo da corte deseja se juntar ao grupo esta noite. O bobo diz se chamar Lezlo e tem um sorriso estranho. Quando todos dormirem, ele tenta morder um PJ, revelando ser um vampiro errante."
+    },
+    "dolUUCT2Rs1Y5g47": {
+     "description": "Shumwise, o muçaro, está sendo perseguido por uma gangue. Ele jura que não é um traidor e não tem ideia de onde está o tesouro de Brunte Calcanho! Salvem-no da gangue de Brunte e ele jura ser o mordomo dos PJs."
     }
    }
   },
