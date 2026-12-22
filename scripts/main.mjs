@@ -122,6 +122,19 @@ function traduzirMetadados() {
   }
 }
 
+/** Põe ou tira a capa de livro de um diário ou de uma janela de compêndio. */
+function vestir(app) {
+  const { JournalEntrySheet } = foundry.applications.sheets.journal
+  const { Compendium } = foundry.applications.sidebar.apps
+  const classe = app instanceof JournalEntrySheet ? 'eem-diario' : app instanceof Compendium ? 'eem-compendio' : null
+  if (!classe || !app.element) return
+  const liga = game.settings.get(MODULO, 'livro')
+  app.element.classList.toggle('eem-livro', liga)
+  app.element.classList.toggle(classe, liga)
+}
+Hooks.on('renderJournalEntrySheet', vestir)
+Hooks.on('renderCompendium', vestir)
+
 Hooks.once('init', () => {
   game.settings.register(MODULO, 'ativo', {
     name: 'Traduzir o compêndio do sistema',
@@ -140,6 +153,15 @@ Hooks.once('init', () => {
     type: Boolean,
     default: true,
     requiresReload: true,
+  })
+  game.settings.register(MODULO, 'livro', {
+    name: 'Diários e compêndios em forma de livro',
+    hint: 'Usa o mesmo desenho das fichas nos diários e nas janelas de compêndio. Vale só para você; desligue para voltar ao visual do Foundry.',
+    scope: 'client',
+    config: true,
+    type: Boolean,
+    default: true,
+    onChange: () => { for (const app of foundry.applications.instances.values()) vestir(app) },
   })
   if (!ativo()) return
   traduzirMetadados()

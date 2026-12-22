@@ -1,0 +1,91 @@
+/* Diários e compêndios em forma de livro. A capa, os botões e os campos vêm de eem-livro.css.
+   As cores por Classe que o sistema põe nas páginas (--class-color) continuam valendo nos detalhes. */
+
+/* ------------------------------------------------ diário: índice à esquerda, página à direita */
+.eem-diario.sheet.journal-entry { background: var(--capa); border-radius: 16px; --button-text-color: var(--tinta); }
+.eem-diario.sheet.journal-entry > .window-content { display: flex; flex-direction: row; }
+.eem-diario.sheet.journal-entry .journal-sidebar {
+  --sidebar-width-expanded: 276px; --sidebar-width-collapsed: 46px; --line-height: 36px;
+  background: var(--areia); border-right: 2.5px solid var(--tinta); color: var(--tinta); font-family: var(--txt);
+}
+.eem-diario .journal-sidebar search { margin: 12px 12px 8px; gap: 7px; }
+.eem-diario .journal-sidebar search input[type=search] { order: 3; min-width: 0; }
+.eem-diario .journal-sidebar :is(search button, .action-buttons button), .eem-diario .journal-header button {
+  height: 34px; min-height: 0; margin: 0; background-color: var(--folha); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 9px; box-shadow: 0 2px 0 var(--tinta); text-shadow: none; font-weight: 800;
+}
+.eem-diario .journal-sidebar .action-buttons button { font: 800 15px/1 var(--txt); }
+.eem-diario .journal-sidebar .action-buttons button.icon, .eem-diario .journal-sidebar button[class*="fa-"] { font-family: 'Font Awesome 7 Pro', 'Font Awesome 6 Pro'; }
+.eem-diario .journal-sidebar button:hover { background-color: #fff; color: var(--tinta); }
+.eem-diario .journal-sidebar button:disabled { background-color: #E5D9BC; color: #6D5B40; border-color: #A28E69; box-shadow: none; opacity: 1; }
+.eem-diario.sheet.journal-entry .journal-sidebar .action-buttons { padding: 12px; border-top: 2px solid var(--linha); }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc { padding: 0 10px 10px; scrollbar-width: thin; scrollbar-color: var(--tinta2) transparent; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc :is(li.page, li.category) { border: 0; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .page-heading { border-radius: 9px; font: 700 16px/1.2 var(--txt); min-height: 36px; padding: 5px 0; color: var(--tinta); }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .page-heading:hover { background: rgba(255, 255, 255, .5); }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .page-heading .page-title:hover { text-shadow: none; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .page-heading :is(.page-number, .page-index) { width: 32px; color: var(--tinta2); font-size: 14px; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .page-heading .page-ownership { width: 28px; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc li.page.active > .page-heading { background: var(--tinta); color: #FFF3D6; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc li.page.active > .page-heading :is(a, .page-number, .page-index) { color: #FFF3D6; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .headings { margin: 3px 0 6px 32px; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .headings li { height: auto; line-height: 1.25; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .heading-link { font: 500 15px/1.25 var(--txt); padding: 4px 6px; color: var(--tinta); border-radius: 7px; text-shadow: none; }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc .heading-link:hover { background: rgba(255, 255, 255, .5); }
+.eem-diario.sheet.journal-entry .journal-sidebar .toc li.category strong { font: 800 19px/1.1 var(--tit); text-transform: none; letter-spacing: 0; text-align: start; padding: 14px 8px 5px; color: var(--tinta); text-shadow: none; }
+
+.eem-diario.sheet.journal-entry .journal-entry-content { border-radius: 0; font-family: var(--txt); color: var(--tinta); }
+.eem-diario.sheet.journal-entry:not(:has(.cover)) .journal-entry-content { background: var(--papel); }
+.eem-diario .journal-header { padding: 14px 30px 0; }
+.eem-diario.sheet.journal-entry .journal-header .title { text-align: start; font: 800 24px/1.1 var(--tit); }
+.eem-diario.sheet.journal-entry .journal-entry-pages { margin: 0; padding: 20px 30px 28px; scrollbar-width: thin; scrollbar-color: var(--tinta2) transparent; }
+
+/* texto da página */
+.eem-diario.sheet.journal-entry .journal-entry-page { --font-h1: var(--tit); --font-h2: var(--tit); --font-h3: var(--tit); --font-h4: var(--tit); --font-h5: var(--tit); --font-blockquote: var(--txt); font: 500 17px/1.48 var(--txt); }
+.eem-diario.sheet.journal-entry .journal-entry-page :is(h1, h2, h3, h4, h5, h6) { font-family: var(--tit); font-weight: 800; text-transform: none; letter-spacing: 0; line-height: 1.1; border: 0; text-shadow: none; }
+.eem-diario.sheet.journal-entry:not(:has(.cover)) .journal-entry-page :is(h1, h2, h3, h4, h5, h6) { color: var(--tinta); }
+.eem-diario.sheet.journal-entry .journal-entry-page h1 { font-size: 40px; text-align: start; margin: 0 0 9px; }
+.eem-diario.sheet.journal-entry .journal-entry-page h2 { font-size: 26px; margin: 22px 0 7px; }
+.eem-diario.sheet.journal-entry .journal-entry-page h3 { font-size: 20px; margin: 18px 0 5px; }
+.eem-diario.sheet.journal-entry .journal-entry-page :is(h4, h5, h6) { font-size: 18px; margin: 14px 0 4px; }
+.eem-diario.sheet.journal-entry .journal-page-content > p { max-width: 78ch; }
+.eem-diario.sheet.journal-entry .journal-page-content p { margin: 0 0 .6em; }
+.eem-diario.sheet.journal-entry .journal-entry-page ul:not([class]) { padding-left: 1.2em; }
+.eem-diario.sheet.journal-entry .journal-entry-page a:is(.content-link, .inline-roll) { color: var(--brasa2); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; background: none; }
+.eem-diario.sheet.journal-entry .journal-entry-page a:is(.content-link, .inline-roll) i { color: inherit; opacity: .75; font-size: .85em; }
+.eem-diario.sheet.journal-entry .journal-entry-page a:is(.content-link, .inline-roll):hover { background: var(--gema); color: var(--tinta); }
+.eem-diario.sheet.journal-entry .journal-entry-page blockquote { background: var(--luz); color: var(--tinta); border: 0; border-radius: 13px; padding: 13px 17px; margin: 12px 0; font: inherit; }
+.eem-diario.sheet.journal-entry .journal-entry-page details { background: var(--luz); border-radius: 13px; padding: 12px 17px; margin: 12px 0; }
+.eem-diario.sheet.journal-entry .journal-entry-page summary { font: 800 19px/1.2 var(--tit); cursor: pointer; }
+.eem-diario.sheet.journal-entry .journal-entry-page table:not(.adversary-stats) { border: 0; border-collapse: separate; border-spacing: 0; background: var(--folha); color: var(--tinta); border-radius: 13px; overflow: hidden; margin: 6px 0 16px; }
+.eem-diario.sheet.journal-entry .journal-entry-page table:not(.adversary-stats) :is(thead, tr) { background: none; }
+.eem-diario.sheet.journal-entry .journal-entry-page table:not(.adversary-stats) :is(th, td) { padding: 7px 13px; border: 0; border-bottom: 1px solid var(--linha); vertical-align: top; text-align: start; color: var(--tinta); }
+.eem-diario.sheet.journal-entry .journal-entry-page table:not(.adversary-stats) th { background: var(--areia); font: 800 16px/1.2 var(--tit); text-transform: none; text-shadow: none; }
+.eem-diario.sheet.journal-entry .journal-entry-page table:not(.adversary-stats) tr:last-child td { border-bottom: 0; }
+.eem-diario.sheet.journal-entry .journal-entry-page td.eem-faixa { font: 800 17px/1.35 var(--tit); white-space: nowrap; width: 1%; color: var(--brasa2); }
+/* linha "Tabela (1d6) Rolar": o link de rolar é um botão */
+.eem-diario.sheet.journal-entry .journal-entry-page p.eem-rolavel { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0 8px; max-width: none; }
+.eem-diario.sheet.journal-entry .journal-entry-page p.eem-rolavel a.content-link { margin-left: auto; padding: 5px 12px; background: var(--gema); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 9px; box-shadow: 0 2px 0 var(--tinta); text-decoration: none; font-weight: 800; line-height: 1.1; }
+.eem-diario .journal-entry-page img { border: 0; }
+
+/* ------------------------------------------------ compêndio: lista de fichas */
+.eem-compendio.compendium-directory { border-radius: 16px; }
+.eem-compendio.compendium-directory .window-header .window-title { visibility: visible; }
+.eem-compendio .header-banner { display: none; }
+.eem-compendio.compendium-directory .compendium-header { margin-top: 0; }
+.eem-compendio.compendium-directory > .window-content { display: flex; flex-direction: column; overflow: hidden; }
+.eem-compendio .directory-header { margin: 0; padding: 11px 6px 9px; background: var(--luz); border-bottom: 2.5px solid var(--tinta); line-height: 1.2; }
+.eem-compendio .directory-header search input[type=search] { background: #fff; }
+.eem-compendio .directory-header button, .eem-compendio .directory-footer button { background-color: var(--folha); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 9px; box-shadow: 0 2px 0 var(--tinta); height: 34px; min-height: 0; text-shadow: none; font-weight: 800; }
+.eem-compendio .directory-header button:hover, .eem-compendio .directory-footer button:hover { background-color: #fff; color: var(--tinta); }
+.eem-compendio .directory-list { --sidebar-item-height: 44px; --sidebar-folder-color: var(--tinta2); padding: 8px 10px 12px; margin: 0; scrollbar-width: thin; scrollbar-color: var(--tinta2) transparent; }
+.eem-compendio.compendium-directory .directory-item, .eem-compendio.compendium-directory .directory-item.folder, .eem-compendio.compendium-directory .directory-item .directory-item { border: 0; }
+.eem-compendio .directory-item.entry { align-items: center; margin: 0 0 6px; padding: 4px 10px 4px 5px; background: var(--folha); border-radius: 11px; color: var(--tinta); font: 700 16px/1.2 var(--txt); }
+.eem-compendio .directory-item.entry:hover { background: var(--gema); }
+.eem-compendio .directory-item.entry .entry-name { line-height: 1.2; color: var(--tinta); text-shadow: none; }
+.eem-compendio .directory-item.entry img { object-fit: contain; object-position: center; border-radius: 8px; }
+.eem-compendio .directory-item.folder { margin-bottom: 6px; }
+.eem-compendio.compendium-directory .directory-item .folder-header { background: linear-gradient(90deg, var(--sidebar-folder-color) 7px, var(--areia) 7px); color: var(--tinta); border: 0; border-radius: 11px; padding: 9px 11px 9px 17px; font: 800 17px/1.15 var(--tit); text-shadow: none; }
+.eem-compendio .directory-item .folder-header :is(h3, a, i) { color: inherit; font: inherit; }
+.eem-compendio .directory-item .folder-header i { font-family: 'Font Awesome 7 Pro', 'Font Awesome 6 Pro'; font-weight: 900; }
+.eem-compendio.compendium-directory .directory-item .subdirectory { border: 0; margin: 6px 0 0; padding: 0 0 0 11px; }
+.eem-compendio .directory-item:is(.context, .active)::after { border: 2.5px solid var(--tinta); border-radius: 11px; }

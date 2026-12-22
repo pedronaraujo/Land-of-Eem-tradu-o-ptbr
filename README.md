@@ -26,6 +26,10 @@ Documentos que já foram importados para o mundo antes de ativar o módulo conti
 
 Buscas do sistema por nome em inglês (por exemplo, as tabelas de NPC aleatório) continuam funcionando, porque o índice guarda o nome original.
 
+## Diários e compêndios em forma de livro
+
+Os diários e as janelas de compêndio usam o mesmo desenho dos outros módulos de Eem: capa de tecido costurada, índice à esquerda e página de papel, com tabelas e quadros fáceis de achar. Vale para todos os diários do mundo, inclusive os de outros módulos. Cada pessoa pode desligar em **Configurações → Diários e compêndios em forma de livro**. A base fica em `styles/eem-livro.css`, igual em todos os módulos; o que é só deste fica em `styles/livros.css`.
+
 ## Como a tradução é guardada
 
 O repositório não guarda o texto original em inglês. Cada frase é identificada pelo hash (sha1, 12 dígitos) do texto em inglês, em `tools/traducao/*.json`. O script de construção junta isso com os compêndios do sistema e gera `dados/*.mjs`, que é o que o módulo carrega.
